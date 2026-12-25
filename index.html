@@ -7,7 +7,7 @@
 body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;background:#f4f5f6;color:#222;font-size:16px}
 a{color:inherit;text-decoration:none}
 .topbar{position:sticky;top:0;z-index:100;background:#fff;border-bottom:1px solid #f0f0f0;height:56px}
-.topbar-in{max-width:1160px;margin:0 auto;height:100%;display:flex;align-items:center;gap:22px;padding:0 16px}
+.topbar-in{max-width:1158px;margin:0 auto;height:100%;display:flex;align-items:center;gap:22px;padding:0 0}
 .logo{font-size:24px;font-weight:800;color:#f04142;letter-spacing:-1px;white-space:nowrap}
 .nav{display:flex;gap:18px;align-items:center;font-size:15px;color:#333;white-space:nowrap}
 .nav .on{color:#f04142;font-weight:600}
@@ -17,21 +17,22 @@ a{color:inherit;text-decoration:none}
 .search button{height:28px;padding:0 16px;background:#f04142;color:#fff;border:0;border-radius:16px;font-size:13px;cursor:pointer}
 .top-right{display:flex;align-items:center;gap:16px;font-size:14px;color:#555;white-space:nowrap}
 .top-right .pub{background:#f04142;color:#fff;padding:6px 14px;border-radius:4px;font-size:13px}
-.wrap{max-width:1160px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:24px;padding:22px 16px 60px;align-items:start}
-.main{background:#fff;border-radius:6px;padding:28px 36px 40px;position:relative}
-.title{font-size:26px;line-height:1.45;font-weight:700;color:#1a1a1a;letter-spacing:.2px}
-.meta{display:flex;align-items:center;gap:10px;margin:16px 0 8px;font-size:13px;color:#999;flex-wrap:wrap}
-.meta .ava{width:32px;height:32px;border-radius:50%;object-fit:cover}
-.meta .name{color:#333;font-weight:600;font-size:14px}
+.wrap{max-width:1158px;margin:0 auto;display:grid;grid-template-columns:270px 420px 420px;gap:24px;padding:22px 0 60px;align-items:start;justify-content:center}
+.main{grid-column:2;background:#fff;border-radius:4px;padding:28px 0 40px;position:relative}
+.side{grid-column:3}
+.title{font-size:20px;line-height:1.45;font-weight:700;color:#1a1a1a;letter-spacing:.2px}
+.meta{display:flex;align-items:center;gap:8px;margin:14px 0 6px;font-size:12px;color:#999;flex-wrap:wrap}
+.meta .ava{width:28px;height:28px;border-radius:50%;object-fit:cover}
+.meta .name{color:#333;font-weight:600;font-size:13px}
 .meta .dot{color:#ccc}
-.decl{font-size:12px;color:#aaa;margin-bottom:20px}
-.article p{font-size:15.5px;line-height:1.95;color:#333;margin:0 0 17px;text-align:justify}
-.article h2{font-size:17.5px;font-weight:700;color:#1a1a1a;margin:26px 0 14px;line-height:1.5}
-.article .img{text-align:center;margin:20px 0}
-.article .img img{width:100%;max-width:680px;border-radius:4px;display:block;margin:0 auto}
-.qa{margin:0 0 16px}
-.qa .q{font-weight:700;color:#222;margin-bottom:8px;line-height:1.8;font-size:16px}
-.qa .a{color:#444;line-height:1.95;text-align:justify;font-size:15.5px}
+.decl{font-size:11px;color:#aaa;margin-bottom:18px}
+.article p{font-size:13.5px;line-height:1.9;color:#333;margin:0 0 15px;text-align:justify}
+.article h2{font-size:15px;font-weight:700;color:#1a1a1a;margin:24px 0 12px;line-height:1.5}
+.article .img{text-align:center;margin:18px 0}
+.article .img img{width:100%;border-radius:3px;display:block;margin:0 auto}
+.qa{margin:0 0 14px}
+.qa .q{font-weight:700;color:#222;margin-bottom:7px;line-height:1.8;font-size:14px}
+.qa .a{color:#444;line-height:1.9;text-align:justify;font-size:13.5px}
 .article .tail-note{font-size:12px;color:#aaa;text-align:right;margin-top:12px}
 .comment-area{margin-top:24px;border-top:1px solid #f0f0f0;padding-top:20px}
 .comment-area h3{font-size:17px;color:#222;margin-bottom:16px}
@@ -40,12 +41,12 @@ a{color:inherit;text-decoration:none}
 .comment-box input{flex:1;border:0;background:transparent;outline:0;font-size:14px;color:#333}
 .comment-box .cbtn{background:#f2f2f2;color:#bbb;border:0;border-radius:4px;padding:7px 18px;font-size:13px;cursor:pointer}
 
-/* 左侧悬浮按钮：黑色实心图标 + 下方文字标签，与截图一致 */
-.float-bar{position:fixed;left:calc(50% - 590px);top:118px;display:flex;flex-direction:column;gap:14px;z-index:50}
-.float-bar .fb{width:44px;display:flex;flex-direction:column;align-items:center;gap:4px;cursor:pointer}
-.float-bar .fb .ico{width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;transition:background .15s}
-.float-bar .fb svg{width:19px;height:19px;fill:#222;display:block}
-.float-bar .fb span{font-size:11px;color:#999;line-height:1}
+/* 左侧悬浮按钮：黑色实心图标 + 下方文字标签，与截图 1:1 对齐 */
+.float-bar{position:fixed;left:calc(50% - 357px);top:158px;display:flex;flex-direction:column;gap:6px;z-index:50}
+.float-bar .fb{width:34px;display:flex;flex-direction:column;align-items:center;gap:2px;cursor:pointer}
+.float-bar .fb .ico{width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;transition:background .15s}
+.float-bar .fb svg{width:17px;height:17px;fill:#222;display:block}
+.float-bar .fb span{font-size:10px;color:#999;line-height:1}
 .float-bar .fb:hover .ico{background:#f04142}
 .float-bar .fb:hover svg{fill:#fff}
 .float-bar .fb:hover span{color:#f04142}
@@ -82,7 +83,8 @@ a{color:inherit;text-decoration:none}
 .vid .vt{font-size:13px;line-height:1.5;color:#333;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .vid .vd{font-size:11px;color:#aaa;margin-top:4px}
 .h4-red{color:#f04142;margin-right:4px}
-@media(max-width:980px){.wrap{grid-template-columns:minmax(0,1fr)}.side{display:none}.float-bar{display:none}.nav{display:none}.main{padding:22px 18px}.title{font-size:21px}}
+@media(max-width:1200px){.wrap{grid-template-columns:minmax(0,1fr) 300px;max-width:980px;padding:22px 16px;gap:20px}.float-bar{display:none}.main{grid-column:1;padding:28px 24px 40px}.side{grid-column:2}}
+@media(max-width:840px){.wrap{grid-template-columns:minmax(0,1fr)}.side{display:none}.nav{display:none}.main{grid-column:1;padding:22px 18px}.title{font-size:21px}}
 </style></head><body>
 <div class="topbar"><div class="topbar-in">
   <div class="logo">今日头条</div>
